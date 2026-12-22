@@ -35,20 +35,20 @@ Small, focused Mac apps you can read the source of. Every app in the forge is:
 
 | App | What it does | Stack |
 | --- | --- | --- |
-| **[Banish](https://github.com/Sollama123/banish)** | The Mac uninstaller that shows you everything, moves it to the Trash, and lets you put it back. | Swift · SwiftUI |
-| **[AutoFrame](https://github.com/Sollama123/autoframe)** | Screen recorder with automatic auto-zoom — raw capture plus cursor telemetry, rendered to 16:9, 4:5, 9:16 or 1:1. | Swift · Python |
-| **[Passdrill](https://github.com/Sollama123/passdrill)** | Password trainer: generate or type a password, drill it from memory, then let it disappear. Offline and sandboxed. | Swift · AppKit |
-| **[ClearMic](https://github.com/Sollama123/ClearMic)** | Real-time microphone enhancer — removes keyboard clicks, fan and room noise before any call app hears you. | C · Swift |
-| **[FocusLock AI](https://github.com/Sollama123/FocusLockAI)** | A quiet fullscreen study workspace with an on-device library, Canvas deadlines and a multi-turn AI tutor. | Swift · SwiftUI |
-| **[Keyflux](https://github.com/Sollama123/Keyflux)** | AI-coached typing trainer that takes intermediate typists past the 100 WPM barrier. | HTML · Swift |
-| **[leakcheck](https://github.com/Sollama123/leakcheck)** | Finds leaked API keys in your working tree, staged changes and git history before you push — masked report, revoke links, one-command pre-commit hook. | Go · CLI |
-| ~~**[Zelquen](https://sollama123.github.io/zelquen/)**~~ | ~~Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac.~~ **Closed for now.** | macOS |
+| **[Banish](https://github.com/macforgehq/banish)** | The Mac uninstaller that shows you everything, moves it to the Trash, and lets you put it back. | Swift · SwiftUI |
+| **[AutoFrame](https://github.com/macforgehq/autoframe)** | Screen recorder with automatic auto-zoom — raw capture plus cursor telemetry, rendered to 16:9, 4:5, 9:16 or 1:1. | Swift · Python |
+| **[Passdrill](https://github.com/macforgehq/passdrill)** | Password trainer: generate or type a password, drill it from memory, then let it disappear. Offline and sandboxed. | Swift · AppKit |
+| **[ClearMic](https://github.com/macforgehq/ClearMic)** | Real-time microphone enhancer — removes keyboard clicks, fan and room noise before any call app hears you. | C · Swift |
+| **[FocusLock AI](https://github.com/macforgehq/FocusLockAI)** | A quiet fullscreen study workspace with an on-device library, Canvas deadlines and a multi-turn AI tutor. | Swift · SwiftUI |
+| **[Keyflux](https://github.com/macforgehq/Keyflux)** | AI-coached typing trainer that takes intermediate typists past the 100 WPM barrier. | HTML · Swift |
+| **[leakcheck](https://github.com/macforgehq/leakcheck)** | Finds leaked API keys in your files, staged changes, git history and GitHub repos before you push — masked report with revoke links, pre-commit hook, GitHub Action and MCP server. | Go · CLI |
+| ~~**[Zelquen](https://macforgehq.github.io/zelquen/)**~~ | ~~Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac.~~ **Closed for now.** | macOS |
 
 ### Also in the forge
 
 - **[topframe-detect](https://github.com/top-frame/topframe-detect)** — private, on-device AI text and image detection for macOS.
-- **[devreport](https://github.com/Sollama123/devreport)** — what did I do today? A local daily report over your sessions and GitHub activity.
-- **[ai-humanizer](https://github.com/Sollama123/ai-humanizer)** — local, auditable text humanizer with a clean web UI.
+- **[devreport](https://github.com/macforgehq/devreport)** — what did I do today? A local daily report over your sessions and GitHub activity.
+- **[ai-humanizer](https://github.com/macforgehq/ai-humanizer)** — local, auditable text humanizer with a clean web UI.
 
 ### Sister project
 
@@ -59,6 +59,7 @@ Small, focused Mac apps you can read the source of. Every app in the forge is:
 - SwiftPM or Xcode, bundled into a real `.app`: ad-hoc signed for development, Developer ID signed and notarized for release.
 - Releases are a DMG or ZIP on GitHub Releases — or a Homebrew cask where one exists.
 - Nothing phones home. If an app needs the network, it says so, and it asks first.
+- The process is written down as an agent skill: [macforgehq/skills](https://github.com/macforgehq/skills).
 
 ## Contributing
 
