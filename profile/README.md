@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/macforgehq/.github/main/assets/logo.svg" width="88" alt="MacForge">
+  <img src="https://raw.githubusercontent.com/macforgehq/.github/main/assets/logo.svg" width="88" alt="MacShed">
 </p>
 
-<h1 align="center">MacForge</h1>
+<h1 align="center">MacShed</h1>
 
 <p align="center">
   <b>Open-source Mac apps.</b><br>
@@ -24,7 +24,7 @@
 
 ## What we build
 
-Small, focused Mac apps you can read the source of. Every app in the forge is:
+Small, focused Mac apps you can read the source of. Every app in the shed is:
 
 - **Native** — Swift, SwiftUI and AppKit. Not a web page in a trench coat.
 - **Local-first** — your data stays on your Mac. No accounts, no tracking, no telemetry.
@@ -43,7 +43,7 @@ Small, focused Mac apps you can read the source of. Every app in the forge is:
 | **[Keyflux](https://github.com/Sollama123/Keyflux)** | AI-coached typing trainer that takes intermediate typists past the 100 WPM barrier. | HTML · Swift |
 | **[Zelquen](https://sollama123.github.io/zelquen/)** | Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac. | macOS |
 
-### Also in the forge
+### Also in the shed
 
 - **[topframe-detect](https://github.com/top-frame/topframe-detect)** — private, on-device AI text and image detection for macOS.
 - **[leakcheck](https://github.com/Sollama123/leakcheck)** — find leaked API keys in your files, staged changes and git history before you push.
