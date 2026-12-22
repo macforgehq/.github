@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/macforge/.github/main/assets/logo.svg" width="88" alt="MacForge">
+  <img src="https://raw.githubusercontent.com/macforgehq/.github/main/assets/logo.svg" width="88" alt="MacForge">
 </p>
 
 <h1 align="center">MacForge</h1>
