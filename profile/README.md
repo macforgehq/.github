@@ -41,12 +41,12 @@ Small, focused Mac apps you can read the source of. Every app in the forge is:
 | **[ClearMic](https://github.com/Sollama123/ClearMic)** | Real-time microphone enhancer — removes keyboard clicks, fan and room noise before any call app hears you. | C · Swift |
 | **[FocusLock AI](https://github.com/Sollama123/FocusLockAI)** | A quiet fullscreen study workspace with an on-device library, Canvas deadlines and a multi-turn AI tutor. | Swift · SwiftUI |
 | **[Keyflux](https://github.com/Sollama123/Keyflux)** | AI-coached typing trainer that takes intermediate typists past the 100 WPM barrier. | HTML · Swift |
+| **[leakcheck](https://github.com/Sollama123/leakcheck)** | Finds leaked API keys in your working tree, staged changes and git history before you push — masked report, revoke links, one-command pre-commit hook. | Go · CLI |
 | ~~**[Zelquen](https://sollama123.github.io/zelquen/)**~~ | ~~Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac.~~ **Closed for now.** | macOS |
 
 ### Also in the forge
 
 - **[topframe-detect](https://github.com/top-frame/topframe-detect)** — private, on-device AI text and image detection for macOS.
-- **[leakcheck](https://github.com/Sollama123/leakcheck)** — find leaked API keys in your files, staged changes and git history before you push.
 - **[devreport](https://github.com/Sollama123/devreport)** — what did I do today? A local daily report over your sessions and GitHub activity.
 - **[ai-humanizer](https://github.com/Sollama123/ai-humanizer)** — local, auditable text humanizer with a clean web UI.
 
