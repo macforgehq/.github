@@ -1,0 +1,64 @@
+<p align="center">
+  <img src="https://raw.githubusercontent.com/macforge/.github/main/assets/logo.svg" width="88" alt="MacForge">
+</p>
+
+<h1 align="center">MacForge</h1>
+
+<p align="center">
+  <b>Open-source Mac apps.</b><br>
+  Native Swift and SwiftUI. Local-first. No accounts, no telemetry, no subscriptions.
+</p>
+
+<p align="center">
+  <img alt="macOS 13+" src="https://img.shields.io/badge/macOS-13%2B-0a84ff">
+  <img alt="Native Swift" src="https://img.shields.io/badge/Swift-native-f05138">
+  <img alt="Open source" src="https://img.shields.io/badge/open%20source-MIT%20%2F%20GPL--3.0-34c759">
+  <img alt="No telemetry" src="https://img.shields.io/badge/telemetry-none-8e8e93">
+</p>
+
+---
+
+## What we build
+
+Small, focused Mac apps you can read the source of. Every app in the forge is:
+
+- **Native** — Swift, SwiftUI and AppKit. Not a web page in a trench coat.
+- **Local-first** — your data stays on your Mac. No accounts, no tracking, no telemetry.
+- **Free and open** — MIT or GPL-3.0. Read it, build it, fork it.
+- **Small on purpose** — one job per app, done properly.
+
+## Apps
+
+| App | What it does | Stack |
+| --- | --- | --- |
+| **[Banish](https://github.com/Sollama123/banish)** | The Mac uninstaller that shows you everything, moves it to the Trash, and lets you put it back. | Swift · SwiftUI |
+| **[AutoFrame](https://github.com/Sollama123/autoframe)** | Screen recorder with automatic auto-zoom — raw capture plus cursor telemetry, rendered to 16:9, 4:5, 9:16 or 1:1. | Swift · Python |
+| **[Passdrill](https://github.com/Sollama123/passdrill)** | Password trainer: generate or type a password, drill it from memory, then let it disappear. Offline and sandboxed. | Swift · AppKit |
+| **[ClearMic](https://github.com/Sollama123/ClearMic)** | Real-time microphone enhancer — removes keyboard clicks, fan and room noise before any call app hears you. | C · Swift |
+| **[FocusLock AI](https://github.com/Sollama123/FocusLockAI)** | A quiet fullscreen study workspace with an on-device library, Canvas deadlines and a multi-turn AI tutor. | Swift · SwiftUI |
+| **[Keyflux](https://github.com/Sollama123/Keyflux)** | AI-coached typing trainer that takes intermediate typists past the 100 WPM barrier. | HTML · Swift |
+
+### Also in the forge
+
+- **[topframe-detect](https://github.com/top-frame/topframe-detect)** — private, on-device AI text and image detection for macOS.
+- **[leakcheck](https://github.com/Sollama123/leakcheck)** — find leaked API keys in your files, staged changes and git history before you push.
+- **[devreport](https://github.com/Sollama123/devreport)** — what did I do today? A local daily report over your sessions and GitHub activity.
+- **[ai-humanizer](https://github.com/Sollama123/ai-humanizer)** — local, auditable text humanizer with a clean web UI.
+
+### Sister project
+
+- **[Top Frame](https://github.com/top-frame/top-frame)** — the menu bar monitor and manager, in its own org: [top-frame](https://github.com/top-frame).
+
+## How we build
+
+- SwiftPM or Xcode, bundled into a real `.app`: ad-hoc signed for development, Developer ID signed and notarized for release.
+- Releases are a DMG or ZIP on GitHub Releases — or a Homebrew cask where one exists.
+- Nothing phones home. If an app needs the network, it says so, and it asks first.
+
+## Contributing
+
+Issues and pull requests are welcome on any repo. Found a bug? Open an issue with your macOS version and the steps to reproduce it.
+
+## License
+
+Each app carries its own license (MIT or GPL-3.0) in its repository.
