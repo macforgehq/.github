@@ -16,6 +16,10 @@
   <img alt="No telemetry" src="https://img.shields.io/badge/telemetry-none-8e8e93">
 </p>
 
+<p align="center">
+  <a href="https://macforgehq.github.io"><b>macforgehq.github.io</b></a> — every app, with screenshots
+</p>
+
 ---
 
 ## What we build
@@ -37,6 +41,7 @@ Small, focused Mac apps you can read the source of. Every app in the forge is:
 | **[ClearMic](https://github.com/Sollama123/ClearMic)** | Real-time microphone enhancer — removes keyboard clicks, fan and room noise before any call app hears you. | C · Swift |
 | **[FocusLock AI](https://github.com/Sollama123/FocusLockAI)** | A quiet fullscreen study workspace with an on-device library, Canvas deadlines and a multi-turn AI tutor. | Swift · SwiftUI |
 | **[Keyflux](https://github.com/Sollama123/Keyflux)** | AI-coached typing trainer that takes intermediate typists past the 100 WPM barrier. | HTML · Swift |
+| **[Zelquen](https://sollama123.github.io/zelquen/)** | Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac. | macOS |
 
 ### Also in the forge
 
