@@ -41,7 +41,8 @@ Small, focused Mac apps you can read the source of. Every app in the shed is:
 | **[ClearMic](https://github.com/macshed/ClearMic)** | Real-time microphone enhancer — removes keyboard clicks, fan and room noise before any call app hears you. | C · Swift |
 | **[FocusLock AI](https://github.com/macshed/FocusLockAI)** | A quiet fullscreen study workspace with an on-device library, Canvas deadlines and a multi-turn AI tutor. | Swift · SwiftUI |
 | **[Keyflux](https://github.com/macshed/Keyflux)** | AI-coached typing trainer that takes intermediate typists past the 100 WPM barrier. | HTML · Swift |
-| **[leakcheck](https://github.com/macshed/leakcheck)** | Finds leaked API keys in your files, staged changes, git history and GitHub repos before you push — masked report with revoke links, pre-commit hook, GitHub Action and MCP server. | Go · CLI |
+| **[leakcheck](https://github.com/macshed/leakcheck)** | Finds leaked API keys in your files, staged changes, git history and GitHub repos before you push — masked report with revoke links, pre-commit hook, GitHub Action and MCP server. `leakcheck publish` checks whether a repo is ready to be made public. | Go · CLI |
+| **[Unstick](https://github.com/macshed/unstick)** | Sees what's holding an external disk, quits those apps cleanly and ejects — never a force-quit, never Terminal. Beta. | Swift · SwiftUI |
 | ~~**[Zelquen](https://macshed.github.io/zelquen/)**~~ | ~~Private hold-to-talk dictation for macOS: hold a key, speak, let go, and the words are typed at your cursor — transcribed on your Mac.~~ **Closed for now.** | macOS |
 
 ### Also in the shed
@@ -53,6 +54,16 @@ Small, focused Mac apps you can read the source of. Every app in the shed is:
 ### Sister project
 
 - **[Top Frame](https://github.com/top-frame/top-frame)** — the menu bar monitor and manager, in its own org: [top-frame](https://github.com/top-frame).
+
+## Coming soon
+
+Green-lit and in the shed next. No repos until there is something to try.
+
+| App | What it will do |
+| --- | --- |
+| **Snooze** | See what's keeping your Mac awake and what woke it — sleep assertions and wake reasons, in plain English. No admin password. |
+| **Oversight** | Every privacy permission your apps have been given — camera, microphone, screen recording, accessibility, full disk access — in one list. |
+| **Snapshot** | What Time Machine's local APFS snapshots are holding, how much disk they really take, and a way to clear the ones you don't need. |
 
 ## How we build
 
