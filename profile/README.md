@@ -17,7 +17,8 @@
 </p>
 
 <p align="center">
-  <a href="https://macshed.github.io"><b>macshed.github.io</b></a> — every app, with screenshots
+  <a href="https://macshed.github.io"><b>macshed.github.io</b></a> — every app, with screenshots<br>
+  <a href="https://macshed.github.io/vision/"><b>the vision</b></a> — every app now and next, with every repo and website
 </p>
 
 ---
@@ -57,7 +58,7 @@ Small, focused Mac apps you can read the source of. Every app in the shed is:
 
 ## Coming soon
 
-Green-lit and on the workbench — icons and a one-line pitch for each [on the website](https://macshed.github.io/#soon). No repos until there is something to try.
+Green-lit and on the workbench — icons and a one-line pitch for each [on the website](https://macshed.github.io/#soon), with the full vision for every app [in macshed/vision](https://github.com/macshed/vision). No repos until there is something to try.
 
 | App | What it will do |
 | --- | --- |
