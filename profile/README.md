@@ -17,8 +17,7 @@
 </p>
 
 <p align="center">
-  <a href="https://macshed.github.io"><b>macshed.github.io</b></a> — every app, with screenshots<br>
-  <a href="https://macshed.github.io/vision/"><b>the vision</b></a> — every app now and next, with every repo and website
+  <a href="https://macshed.github.io"><b>macshed.github.io</b></a> — every app, with screenshots
 </p>
 
 ---
@@ -58,21 +57,21 @@ Small, focused Mac apps you can read the source of. Every app in the shed is:
 
 ## Coming soon
 
-Green-lit and on the workbench — icons and a one-line pitch for each [on the website](https://macshed.github.io/#soon), with the full vision for every app [in macshed/vision](https://github.com/macshed/vision). No repos until there is something to try.
+Green-lit and on the workbench — each has a repo and a page with its vision, collected [on the website](https://macshed.github.io/#soon) too. They become real apps when they ship.
 
-| App | What it will do |
-| --- | --- |
-| **Snooze** | See what's keeping your Mac awake and what woke it — sleep assertions and wake reasons, in plain English. No admin password. |
-| **Oversight** | Every privacy permission your apps have been given — camera, microphone, screen recording, accessibility, full disk access — in one list. |
-| **Snapshot** | What Time Machine's local APFS snapshots are holding, how much disk they really take, and a way to clear the ones you don't need. |
-| **Guestbook** | What's been plugged into your Mac, and when — a local history of the USB devices and Bluetooth gadgets that have connected. |
-| **Lantern** | What your Mac is telling everyone on the Wi-Fi — file sharing, screen sharing, AirPlay, printers — and who else is on the same network. |
-| **Roam** | The Wi-Fi networks your Mac still remembers, and a way to forget the ones you'll never join again. |
-| **Drydock** | Sign, notarize, staple and build a DMG for a Mac app, in one window, with every step's state in front of you. |
-| **Origins** | Where a downloaded file really came from — the URL, app and date macOS recorded — and a way to clear the quarantine flag. |
-| **Linkrot** | Finder aliases and symbolic links that point at nothing, shown with where they used to point, fixed or removed. |
-| **Lapse** | A countdown for the signing certificates, provisioning profiles and notarization credentials your projects depend on. |
-| **Lately** | The Mac's unified log in plain words — what happened at 2:14 a.m., saved as a file when you need it. |
+| App | What it will do | Website |
+| --- | --- | --- |
+| **[Snooze](https://github.com/macshed/snooze)** | See what's keeping your Mac awake and what woke it — sleep assertions and wake reasons, in plain English. No admin password. | [macshed.github.io/snooze](https://macshed.github.io/snooze/) |
+| **[Oversight](https://github.com/macshed/oversight)** | Every privacy permission your apps have been given — camera, microphone, screen recording, accessibility, full disk access — in one list. | [macshed.github.io/oversight](https://macshed.github.io/oversight/) |
+| **[Snapshot](https://github.com/macshed/snapshot)** | What Time Machine's local APFS snapshots are holding, how much disk they really take, and a way to clear the ones you don't need. | [macshed.github.io/snapshot](https://macshed.github.io/snapshot/) |
+| **[Guestbook](https://github.com/macshed/guestbook)** | What's been plugged into your Mac, and when — a local history of the USB devices and Bluetooth gadgets that have connected. | [macshed.github.io/guestbook](https://macshed.github.io/guestbook/) |
+| **[Lantern](https://github.com/macshed/lantern)** | What your Mac is telling everyone on the Wi-Fi — file sharing, screen sharing, AirPlay, printers — and who else is on the same network. | [macshed.github.io/lantern](https://macshed.github.io/lantern/) |
+| **[Roam](https://github.com/macshed/roam)** | The Wi-Fi networks your Mac still remembers, and a way to forget the ones you'll never join again. | [macshed.github.io/roam](https://macshed.github.io/roam/) |
+| **[Drydock](https://github.com/macshed/drydock)** | Sign, notarize, staple and build a DMG for a Mac app, in one window, with every step's state in front of you. | [macshed.github.io/drydock](https://macshed.github.io/drydock/) |
+| **[Origins](https://github.com/macshed/origins)** | Where a downloaded file really came from — the URL, app and date macOS recorded — and a way to clear the quarantine flag. | [macshed.github.io/origins](https://macshed.github.io/origins/) |
+| **[Linkrot](https://github.com/macshed/linkrot)** | Finder aliases and symbolic links that point at nothing, shown with where they used to point, fixed or removed. | [macshed.github.io/linkrot](https://macshed.github.io/linkrot/) |
+| **[Lapse](https://github.com/macshed/lapse)** | A countdown for the signing certificates, provisioning profiles and notarization credentials your projects depend on. | [macshed.github.io/lapse](https://macshed.github.io/lapse/) |
+| **[Lately](https://github.com/macshed/lately)** | The Mac's unified log in plain words — what happened at 2:14 a.m., saved as a file when you need it. | [macshed.github.io/lately](https://macshed.github.io/lately/) |
 
 ## How we build
 
